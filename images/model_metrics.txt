@@ -1,0 +1,19 @@
+MÉTRICAS DO MODELO (Regressão Logística)
+----------------------------------------
+Acurácia: 0.733
+Precisão: 0.499
+Recall: 0.797
+F1-score: 0.613
+ROC-AUC: 0.840
+
+Top 10 fatores (coeficientes):
+tenure                           -1.233570
+MonthlyCharges                   -1.024866
+InternetService_Fiber optic       0.798656
+Contract_Two year                -0.625004
+TotalCharges                      0.598146
+Contract_One year                -0.296701
+StreamingTV_Yes                   0.280310
+StreamingMovies_Yes               0.270124
+MultipleLines_Yes                 0.206064
+PaymentMethod_Electronic check    0.178524

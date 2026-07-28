@@ -1,0 +1,17 @@
+
+RESUMO DE INSIGHTS - CUSTOMER CHURN
+-------------------------------------
+Total de clientes analisados: 7032
+Taxa de churn geral: 26.6%
+
+Contrato Month-to-month: 42.7% de churn (maior risco)
+Contrato Two year: 2.8% de churn (menor risco)
+
+Clientes nos primeiros 6 meses: 53.3% de churn
+Clientes com 49-72 meses de casa: 9.5% de churn
+
+Pior método de pagamento (churn): Electronic check (45.3%)
+Melhor método de pagamento (churn): Credit card (automatic) (15.3%)
+
+Clientes SEM nenhum serviço adicional: 34.3% de churn
+Clientes COM Suporte Técnico: 15.2% de churn
